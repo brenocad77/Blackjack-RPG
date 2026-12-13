@@ -1,8 +1,5 @@
 # 🃏 Blackjack RPG — Processador ICMC
 
-![Assembly](https://img.shields.io/badge/Language-Assembly%20ICMC-blue.svg)
-![Architecture](https://img.shields.io/badge/Architecture-16--bit%20RISC%20ICMC-green.svg)
-![Genre](https://img.shields.io/badge/Genre-Card%20Game%20%2F%20RPG-red.svg)
 
 Projeto desenvolvido em linguagem **Assembly** para a arquitetura do **Processador ICMC** (Instituto de Ciências Matemáticas e de Computação — USP São Carlos). O software implementa um jogo de **Blackjack (21) com elementos de RPG**, onde o jogador progride por uma campanha enfrentando **5 chefes com mecânicas exclusivas**, gerenciando fichas, apostas, dano baseado na pontuação e habilidades especiais.
 
@@ -99,13 +96,3 @@ Ao derrotar cada chefe, o jogador avança para o próximo estágio recebendo **f
 
 ---
 
-## 📁 Estrutura de Arquivos
-
-```text
-├── blackjack.asm         # Código-fonte completo do jogo em Assembly ICMC
-├── blackjack.mif         # Código de máquina montado pronto para execução
-├── charmap.mif           # Mapa de caracteres (fonte) utilizado pelo vídeo do simulador
-├── Simulador/            # Executáveis do Montador, Simulador e arquivos .mif
-├── Sublime Text 3/       # Editor configurado com Build System "Assembly ICMC" (F7)
-└── README.md             # Documentação do projeto
-```
