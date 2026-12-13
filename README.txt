@@ -1,13 +1,22 @@
-Manual:
+# 🃏 Blackjack RPG — Processador ICMC
 
-- Salve seus arquivos na pasta "Simulador".
-- Tenha certeza que o "charmap.mif" tamb�m est� na pasta "Simulador".
-- Para programar, utilize o "sublime_text.exe" dentro da pasta "Sublime Text 3".
-- Com o Sublime Text aberto, pressione F7 para Montar e Simular o c�digo.
+Jogo de **Blackjack com elementos de RPG** desenvolvido em linguagem **Assembly** para a arquitetura do **Processador ICMC** (USP São Carlos). O jogador enfrenta uma campanha contra **5 chefes progressivos**, gerenciando fichas, apostas, dano baseado em pontos e habilidades especiais.
 
-F.A.Q:
+---
 
-- Meu F7 n�o compila!
-	V� em Tools > Build System , e verifique se a op��o "Assembly ICMC" est� selecionada.
+## 🎥 Vídeo de Apresentação
 
-Outros erros, d�vidas ou sugest�es sobre o Sublime Text, entre em contato: carlosasj@hotmail.com.br
+Assista à demonstração completa do projeto no YouTube:
+
+[![Vídeo de Apresentação - Blackjack RPG](https://img.youtube.com/vi/Fh7HGApaVtk/0.jpg)](https://youtu.be/Fh7HGApaVtk)
+
+🔗 **Link direto:** https://youtu.be/Fh7HGApaVtk
+
+---
+
+## 🛠️ Manual de Instalação e Execução (Windows / Sublime Text 3)
+
+1. Salve seus arquivos (`.asm`) dentro da pasta **`Simulador`**.
+2. Tenha certeza de que o arquivo **`charmap.mif`** também está dentro da pasta **`Simulador`**.
+3. Para programar, abra o editor **`sublime_text.exe`** localizado dentro da pasta **`Sublime Text 3`**.
+4. Com o arquivo `.asm` aberto no Sublime Text, pressione **`F7`** para **Montar e Simular** o código automaticamente.
